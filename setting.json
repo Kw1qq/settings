@@ -1,0 +1,64 @@
+{
+    "files.autoSave": "afterDelay",
+
+    "editor.minimap.enabled": false,
+    "editor.tabSize": 2,
+    "editor.cursorBlinking": "expand",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.fontLigatures": false,
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.fontSize": 14,
+    "editor.language.brackets": [],
+    "editor.glyphMargin": false,
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.wordBasedSuggestions": "matchingDocuments",
+    "editor.parameterHints.enabled": true,
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    },
+
+    "terminal.integrated.cursorStyle": "underline",
+    "terminal.integrated.fontFamily": "JetBrains Mono",
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+
+    "workbench.colorTheme": "One Dark Pro Night Flat",
+    "workbench.iconTheme": "bearded-icons",
+    "workbench.tree.indent": 18,
+    "workbench.settings.applyToAllProfiles": [
+        "editor.fontFamily"
+    ],
+    "workbench.editor.editorActionsLocation": "hidden",
+    "workbench.layoutControl.enabled": false,
+
+    "explorer.confirmDelete": false,
+
+    "git.suggestSmartCommit": false,
+
+    "window.zoomLevel": 1,
+
+    "debug.toolBarLocation": "hidden",
+    "debug.focusWindowOnBreak": false,
+    "debug.showInlineBreakpointCandidates": false,
+    "debug.showBreakpointsInOverviewRuler": false,
+
+    "breadcrumbs.icons": false,
+    "breadcrumbs.showKeys": false,
+    "breadcrumbs.showFiles": false,
+    "breadcrumbs.symbolPath": "off",
+    "breadcrumbs.showArrays": false,
+    "breadcrumbs.showEvents": false,
+    "breadcrumbs.showFields": false,
+    "breadcrumbs.showClasses": false,
+    "breadcrumbs.showMethods": false,
+    "breadcrumbs.showBooleans": false,
+    "breadcrumbs.showFunctions": false,
+    "breadcrumbs.showConstants": false,
+    "breadcrumbs.showEnumMembers": false,
+    "breadcrumbs.showConstructors": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.statusBar.visible": false,
+
+
+}
